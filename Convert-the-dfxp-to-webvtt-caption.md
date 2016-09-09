@@ -3,7 +3,8 @@ Requirements:
 The GitHub repository for pycaption
 The GitHub repository for pycaption-cli
 Edit from line 209 file pycaption/pycaption/webvtt.py:
-`def write(self, caption_set, lang=''):
+`
+def write(self, caption_set, lang=''):
         """
         :type caption_set: CaptionSet
         """
